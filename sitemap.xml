@@ -193,4 +193,31 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://samenamjun.github.io/posts/18/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://samenamjun.github.io/posts/17/"/>
   </url>
+  <url>
+    <loc>https://samenamjun.github.io/posts/19/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://samenamjun.github.io/posts/19/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://samenamjun.github.io/posts/20/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://samenamjun.github.io/posts/21/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://samenamjun.github.io/posts/20/"/>
+  </url>
+  <url>
+    <loc>https://samenamjun.github.io/posts/20/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://samenamjun.github.io/posts/19/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://samenamjun.github.io/posts/20/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://samenamjun.github.io/posts/21/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://samenamjun.github.io/posts/20/"/>
+  </url>
+  <url>
+    <loc>https://samenamjun.github.io/posts/21/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://samenamjun.github.io/posts/19/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://samenamjun.github.io/posts/20/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://samenamjun.github.io/posts/21/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://samenamjun.github.io/posts/20/"/>
+  </url>
 </urlset>
