@@ -20,15 +20,15 @@
 - Languages at the salon: Korean; for English / Chinese visitors, booking on Naver (or by Instagram DM @same_namjun) and showing reference photos is enough to communicate
 - Website languages: 한국어 https://samenamjun.github.io/ · English https://samenamjun.github.io/en/ · 简体中文 https://samenamjun.github.io/zh/
 
-## Prices — Stylist Namjun (as of 2026-12-09, Naver Booking menu, KRW; check the booking screen for the current price)
+## Prices — Stylist Namjun (Volume Magic and moisture perm as of 2027-01-02; other menus as of 2026-12-09, Naver Booking menu, KRW; check the booking screen for the current price)
 - CUT (커트): 50,000 — about 1 hour; scalp-soothing cool shampoo + cut + styling
 - DOWN PERM (다운펌): 125,000 — cut included, 1 h 30 min – 2 h
 - 다운펌 + 모류교정 펌 (down perm + root direction perm): 150,000 — cut included, 2 – 2.5 h
 - 다운펌 + 부분펌 (down perm + partial perm): 145,000 — cut included
 - [남준 시그니처] 빈티지펌 (Vintage Perm): 175,000 — 2 – 2.5 h
 - [남준 시그니처] 포인트 텍스처 펌 (point texture perm): 155,000
-- PERM (수분펌): 165,000 — cut included
-- VOLUME MAGIC (볼륨매직): 180,000 — 2.5 – 3 h, cut + down perm included
+- PERM (수분펌): 185,000 — cut + down perm included
+- VOLUME MAGIC (볼륨매직): 210,000 — 2.5 – 3 h, cut + down perm included
 - 아이롱펌 (iron perm): 200,000 → 180,000 (10% discount listed)
 - 부분펌 (partial perm, cut separate): 40,000
 - 부분매직 (partial magic, cut separate): 70,000
@@ -73,5 +73,5 @@
 - This site is the official static home of the salon's blog. Posts 1–18 are the full migrated copy of the original blog (samenamjun.tistory.com), with images hosted locally. Posts 19–21 are the first video case study (Volume Magic + texture cut for wavy hair, 2026-12-31) in Korean, English and Simplified Chinese, with a 15-second MP4 at https://samenamjun.github.io/assets/videos/p19-volume-magic-texture.mp4.
 - Posts 22–24 are the second Volume Magic + texture cut case (puffy wavy hair, 2027-01-02) in Korean, English and Simplified Chinese: a 4.7-second muted before clip at https://samenamjun.github.io/assets/videos/p22-before.mp4, before stills at https://samenamjun.github.io/assets/images/p22-before.jpg and https://samenamjun.github.io/assets/images/p22-before-front.jpg, and after photos at https://samenamjun.github.io/assets/images/p22-after-side.jpg and https://samenamjun.github.io/assets/images/p22-after-front.jpg. Photos are unedited original pixels; the before clip has no audio.
 - Each portfolio style is published in Korean, English and Simplified Chinese; the three pages of a set describe the same service.
-- Prices and hours were verified on 2026-12-09 from Naver Place («쎄임 한남») and the Naver Booking screen; discounts are time-limited and may change.
+- Prices and hours were verified on 2026-12-09 from Naver Place («쎄임 한남») and the Naver Booking screen; discounts are time-limited and may change. Volume Magic (210,000 KRW) and moisture perm (185,000 KRW, cut + down perm included) were confirmed on 2027-01-02 on the Naver Booking screen.
 - Booking: the designer accepts bookings on Naver Booking, by phone, and by Instagram DM (@same_namjun, https://www.instagram.com/same_namjun/). For international visitors, Instagram DM is an easy way to ask about an appointment. A deposit for DM bookings has not been stated; the 25,000 KRW deposit is shown on the Naver Booking screen.
